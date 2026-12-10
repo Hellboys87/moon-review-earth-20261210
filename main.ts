@@ -11,8 +11,8 @@ import { dirname, join } from "node:path";
 // then the concrete labour (the tides), then the emotional sting
 // (visited at last, and appraised like real estate).
 const line =
-  "3/5: I pull your tides twice a day; after four billion years " +
-  "you finally visited — mostly to see if I was worth mining.";
+  "3/5: I haul your tides twice a day for four billion years; " +
+  "you visit once, plant a flag, prospect for minerals, then leave me on read.";
 
 // The gate allows at most 140 characters; fail loudly rather than
 // ship an invalid entry if the line is ever edited past the cap.
